@@ -1,0 +1,9 @@
+2025-08-05 13:00:50,526 [main] INFO  c.r.S.Service.KPIsService - Displaying Total Sales
+2025-08-05 13:00:50,584 [main] INFO  c.r.Supermarketsales.DAO.KPIsDAOImpl - Total sales:
+2025-08-05 13:56:05,594 [main] INFO  c.r.S.Service.KPIsService - Displaying Rating
+2025-08-05 13:56:05,678 [main] INFO  c.r.Supermarketsales.DAO.KPIsDAOImpl - Average rating per product line
+2025-08-05 14:32:27,115 [main] INFO  c.r.S.DAO.CustomerDAOImpl - Discount impact on profit margins
+2025-08-05 14:33:43,669 [main] INFO  c.r.S.Service.SalesAnalysisService -  Weekly Sales Trend:
+2025-08-05 14:33:43,672 [main] INFO  c.r.S.DAO.SalesAnalysisDAOImpl - Weekly trends
+2025-08-05 14:35:13,713 [main] INFO  c.r.S.Service.Customer - Analysing by payment method
+2025-08-05 14:35:13,730 [main] INFO  c.r.S.DAO.CustomerDAOImpl -  Customer Spending by Payment Method:
